@@ -1,6 +1,8 @@
 import { ChangeDetectionStrategy, Component, OnDestroy, OnInit, ViewEncapsulation } from '@angular/core';
 import { Subject, takeUntil } from 'rxjs';
 import { CaddyService } from 'app/modules/admin/dashboards/caddy/caddy.service';
+import { caddy as caddyData } from 'app/mock-api/dashboards/caddy/data';
+
 
 @Component({
     selector       : 'caddy',
@@ -10,7 +12,7 @@ import { CaddyService } from 'app/modules/admin/dashboards/caddy/caddy.service';
 })
 export class CaddyComponent implements OnInit, OnDestroy
 {
-    data: any;
+    data: any = caddyData;
     private _unsubscribeAll: Subject<any> = new Subject<any>();
 
     /**
@@ -32,14 +34,14 @@ export class CaddyComponent implements OnInit, OnDestroy
     ngOnInit(): void
     {
         // Get the data
+        /*
         this._caddyService.data$
             .pipe(takeUntil(this._unsubscribeAll))
             .subscribe((data) => {
-
                 // Store the data
                 this.data = data;
             });
-
+        */
     }
 
     /**

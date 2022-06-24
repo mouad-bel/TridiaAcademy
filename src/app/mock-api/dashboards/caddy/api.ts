@@ -32,7 +32,7 @@ export class CaddyMockApi
         // @ Sales - GET
         // -----------------------------------------------------------------------------------------------------
         this._fuseMockApiService
-            .onGet('api/dashboards/caddy')
+            .onGet('api/dashboards/project')
             .reply(() => [200, cloneDeep(this._caddy)]);
     }
 }
