@@ -10,6 +10,13 @@ export const defaultNavigation: FuseNavigationItem[] = [
         icon    : 'heroicons_outline:home',
         children: [
             {
+                id   : 'dashboards.caddy',
+                title: 'Caddy',
+                type : 'basic',
+                icon : 'heroicons_outline:user-group',
+                link : '/dashboards/caddy'
+            },
+            {
                 id   : 'dashboards.project',
                 title: 'Project',
                 type : 'basic',
