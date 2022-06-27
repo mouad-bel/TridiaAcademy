@@ -10,12 +10,70 @@ export const defaultNavigation: FuseNavigationItem[] = [
         icon    : 'heroicons_outline:home',
         children: [
             {
+                id   : 'dashboards.home',
+                title: 'Home',
+                type : 'basic',
+                icon : 'heroicons_outline:user-group',
+                link : '/dashboards/home'
+            },
+            {
+                id   : 'dashboards.ticket',
+                title: 'Ticket Reservation',
+                type : 'basic',
+                icon : 'heroicons_outline:user-group',
+                link : '/dashboards/ticket'
+            },
+            {
                 id   : 'dashboards.caddy',
-                title: 'Caddy',
+                title: 'Caddy Reservation',
                 type : 'basic',
                 icon : 'heroicons_outline:user-group',
                 link : '/dashboards/caddy'
             },
+            {
+                id   : 'dashboards.proShop',
+                title: 'E-Pro Shop',
+                type : 'basic',
+                icon : 'heroicons_outline:user-group',
+                link : '/dashboards/proshop'
+            },
+            {
+                id   : 'dashboards.restaurant',
+                title: 'Restaurant',
+                type : 'basic',
+                icon : 'heroicons_outline:user-group',
+                link : '/dashboards/restaurant'
+            },
+            {
+                id   : 'dashboards.comp',
+                title: 'Compétitions',
+                type : 'basic',
+                icon : 'heroicons_outline:user-group',
+                link : '/dashboards/competition'
+            },
+            {
+                id   : 'dashboards.ar',
+                title: 'AR Expérience',
+                type : 'basic',
+                icon : 'heroicons_outline:user-group',
+                link : '/dashboards/ar'
+            },
+            {
+                id   : 'dashboards.help',
+                title: 'Help',
+                type : 'basic',
+                icon : 'heroicons_outline:user-group',
+                link : '/dashboards/help'
+            },
+        ]
+    },
+    {
+        id      : 'dashboards',
+        title   : 'Dashboards',
+        subtitle: 'Unique dashboard designs',
+        type    : 'group',
+        icon    : 'heroicons_outline:home',
+        children: [
             {
                 id   : 'dashboards.project',
                 title: 'Project',
