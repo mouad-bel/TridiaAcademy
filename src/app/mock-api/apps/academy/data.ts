@@ -654,60 +654,70 @@ export const demoCourseSteps = [
         order   : 0,
         title   : 'Introduction',
         subtitle: 'Introducing the library and how it works',
+        videoUrl: 'https://www.youtube.com/watch?v=pIaBEedSQYU&pp=ygUPY291cnNlcmEgdmlkZW9z',
         content : `<h2 class="text-2xl sm:text-3xl">Introduction</h1> ${demoCourseContent}`
     },
     {
         order   : 1,
         title   : 'Get the sample code',
         subtitle: 'Where to find the sample code and how to access it',
+        videoUrl: 'https://www.youtube.com/watch?v=pIaBEedSQYU&pp=ygUPY291cnNlcmEgdmlkZW9z',
         content : `<h2 class="text-2xl sm:text-3xl">Get the sample code</h1> ${demoCourseContent}`
     },
     {
         order   : 2,
         title   : 'Create a Firebase project and Set up your app',
         subtitle: 'How to create a basic Firebase project and how to run it locally',
+        videoUrl: 'https://www.youtube.com/watch?v=pIaBEedSQYU&pp=ygUPY291cnNlcmEgdmlkZW9z',
         content : `<h2 class="text-2xl sm:text-3xl">Create a Firebase project and Set up your app</h1> ${demoCourseContent}`
     },
     {
         order   : 3,
         title   : 'Install the Firebase Command Line Interface',
         subtitle: 'Setting up the Firebase CLI to access command line tools',
+        videoUrl: 'https://www.youtube.com/watch?v=pIaBEedSQYU&pp=ygUPY291cnNlcmEgdmlkZW9z',
         content : `<h2 class="text-2xl sm:text-3xl">Install the Firebase Command Line Interface</h1> ${demoCourseContent}`
     },
     {
         order   : 4,
         title   : 'Deploy and run the web app',
         subtitle: 'How to build, push and run the project remotely',
+        videoUrl: 'https://www.youtube.com/watch?v=pIaBEedSQYU&pp=ygUPY291cnNlcmEgdmlkZW9z',
         content : `<h2 class="text-2xl sm:text-3xl">Deploy and run the web app</h1> ${demoCourseContent}`
     },
     {
         order   : 5,
         title   : 'The Functions Directory',
         subtitle: 'Introducing the Functions and Functions Directory',
+        videoUrl: 'https://www.youtube.com/watch?v=pIaBEedSQYU&pp=ygUPY291cnNlcmEgdmlkZW9z',
         content : `<h2 class="text-2xl sm:text-3xl">The Functions Directory</h1> ${demoCourseContent}`
     },
     {
         order   : 6,
         title   : 'Import the Cloud Functions and Firebase Admin modules',
         subtitle: 'Create your first Function and run it to administer your app',
+        videoUrl: 'https://www.youtube.com/watch?v=pIaBEedSQYU&pp=ygUPY291cnNlcmEgdmlkZW9z',
         content : `<h2 class="text-2xl sm:text-3xl">Import the Cloud Functions and Firebase Admin modules</h1> ${demoCourseContent}`
     },
     {
         order   : 7,
         title   : 'Welcome New Users',
         subtitle: 'How to create a welcome message for the new users',
+        videoUrl: 'https://www.youtube.com/watch?v=pIaBEedSQYU&pp=ygUPY291cnNlcmEgdmlkZW9z',
         content : `<h2 class="text-2xl sm:text-3xl">Welcome New Users</h1> ${demoCourseContent}`
     },
     {
         order   : 8,
         title   : 'Images moderation',
         subtitle: 'How to moderate images; crop, resize, optimize',
+        videoUrl: 'https://www.youtube.com/watch?v=pIaBEedSQYU&pp=ygUPY291cnNlcmEgdmlkZW9z',
         content : `<h2 class="text-2xl sm:text-3xl">Images moderation</h1> ${demoCourseContent}`
     },
     {
         order   : 9,
         title   : 'New Message Notifications',
         subtitle: 'How to create and push a notification to a user',
+        videoUrl: 'https://www.youtube.com/watch?v=pIaBEedSQYU&pp=ygUPY291cnNlcmEgdmlkZW9z',
         content : `<h2 class="text-2xl sm:text-3xl">New Message Notifications</h1> ${demoCourseContent}`
     },
     {

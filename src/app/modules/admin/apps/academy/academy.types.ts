@@ -18,6 +18,7 @@ export interface Course
         title?: string;
         subtitle?: string;
         content?: string;
+        videoUrl?: string;
     }[];
     totalSteps?: number;
     updatedAt?: number;

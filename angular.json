@@ -2,6 +2,7 @@
     "$schema": "./node_modules/@angular/cli/lib/config/schema.json",
     "version": 1,
     "cli": {
+      "analytics": false,
         "defaultCollection": "@angular-eslint/schematics",
         "cache": {
             "enabled": false
@@ -9,7 +10,7 @@
     },
     "newProjectRoot": "projects",
     "projects": {
-        "fuse": {
+        "TridiaAcademy": {
             "projectType": "application",
             "schematics": {
                 "@schematics/angular:component": {
@@ -23,7 +24,7 @@
                 "build": {
                     "builder": "@angular-devkit/build-angular:browser",
                     "options": {
-                        "outputPath": "dist/fuse",
+                        "outputPath": "dist/TridiaAcademy",
                         "index": "src/index.html",
                         "main": "src/main.ts",
                         "polyfills": "src/polyfills.ts",
@@ -98,10 +99,10 @@
                     "builder": "@angular-devkit/build-angular:dev-server",
                     "configurations": {
                         "production": {
-                            "browserTarget": "fuse:build:production"
+                            "browserTarget": "TridiaAcademy:build:production"
                         },
                         "development": {
-                            "browserTarget": "fuse:build:development"
+                            "browserTarget": "TridiaAcademy:build:development"
                         }
                     },
                     "defaultConfiguration": "development"
@@ -109,7 +110,7 @@
                 "extract-i18n": {
                     "builder": "@angular-devkit/build-angular:extract-i18n",
                     "options": {
-                        "browserTarget": "fuse:build"
+                        "browserTarget": "TridiaAcademy:build"
                     }
                 },
                 "test": {
@@ -143,5 +144,5 @@
             }
         }
     },
-    "defaultProject": "fuse"
+    "defaultProject": "TridiaAcademy"
 }

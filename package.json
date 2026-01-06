@@ -1,7 +1,7 @@
 {
-    "name": "@fuse/demo",
+    "name": "tridia-academy",
     "version": "14.1.1",
-    "description": "Fuse - Angular Admin Template and Starter Project",
+    "description": "TridiaAcademy - Angular Admin Template and Starter Project",
     "author": "https://themeforest.net/user/srcn",
     "license": "https://themeforest.net/licenses/standard",
     "private": true,

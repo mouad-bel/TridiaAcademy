@@ -171,6 +171,38 @@ export class AcademyDetailsComponent implements OnInit, OnDestroy
         return item.id || index;
     }
 
+    /**
+     * Get content without title (for rendering after video)
+     *
+     * @param content
+     */
+    getContentWithoutTitle(content: string): string
+    {
+        if ( !content )
+        {
+            return '';
+        }
+
+        // Remove the first h1 or h2 tag and its content
+        return content.replace(/<h[12][^>]*>.*?<\/h[12]>/i, '').trim();
+    }
+
+    /**
+     * Get title from content
+     *
+     * @param content
+     */
+    getTitleFromContent(content: string): string
+    {
+        if ( !content )
+        {
+            return '';
+        }
+
+        const match = content.match(/<h[12][^>]*>(.*?)<\/h[12]>/i);
+        return match ? match[1] : '';
+    }
+
     // -----------------------------------------------------------------------------------------------------
     // @ Private methods
     // -----------------------------------------------------------------------------------------------------

@@ -15,13 +15,15 @@ import { academyRoutes } from 'app/modules/admin/apps/academy/academy.routing';
 import { AcademyComponent } from 'app/modules/admin/apps/academy/academy.component';
 import { AcademyDetailsComponent } from 'app/modules/admin/apps/academy/details/details.component';
 import { AcademyListComponent } from 'app/modules/admin/apps/academy/list/list.component';
+import { SafeUrlPipe } from 'app/modules/admin/apps/academy/safe-url.pipe';
 import { MatTabsModule } from '@angular/material/tabs';
 
 @NgModule({
     declarations: [
         AcademyComponent,
         AcademyDetailsComponent,
-        AcademyListComponent
+        AcademyListComponent,
+        SafeUrlPipe
     ],
     imports     : [
         RouterModule.forChild(academyRoutes),
